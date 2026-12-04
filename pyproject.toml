@@ -23,6 +23,10 @@ dev = [
 [project.scripts]
 mcp-group-chat = "mcp_group_chat.__main__:main"
 
+[project.urls]
+Homepage = "https://github.com/Jerry-Wu-GitHub/mcp-group-chat"
+Repository = "https://github.com/Jerry-Wu-GitHub/mcp-group-chat.git"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
